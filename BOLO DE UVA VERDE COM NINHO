@@ -1,0 +1,42 @@
+// preparo 1
+primeiroPasso = "1. vá até o super mercado \n "
+segundoPasso = "2.compre os ingredientes da lista \n "
+terceiroPasso = "3. leia a lista de ingredientes(economimze) \n"
+quartoPasso = "4. lista: uva verde, creme de leite (5 caixas), leite (1 litro), leite ninho em pó(1 lata), farinha(1kg),fermento químico, açucar, ovos, leite condensado (3 caixas) \n "
+quintoPasso = "5. chegue em casa \n "
+sextoPasso = "6. lave as mãos \n "
+sétimoPasso = "7. pegue uma vasilha grande \n "
+oitavoPasso = "8. dentro da vasilha coloque 3 xicaras e meia de farinha\n "
+nonoPassoPasso = "9. coloque duas xicaras de açucar \n "
+décimoPassoPasso = "10. coloque três ovos \n "
+décimoPrimeiroPasso = "11. adicione 3 xícaras e meia de leite \n "
+décimoSegundoPasso = "12. bata com o fue ou com a batedeira \n "
+décimoterceiroPasso = "13. depois que estiver homogeneo coloque para assar em 180c em uma forma de 40x35 \n "
+// preparo 2 (recheiro 1, creme de leite ninho)
+décimoQuartoPasso = "14. coloque na panela duas caixas de creme de leite \n "
+décimoQuintoPasso = "15. adicione 1 caixa de leite condensado \n "
+décimosextoPasso = "16. esquente e mexa até ficar homogeneo e firme(caso queira um recheio mais liquido adicione meia xicara de leite \n "
+décimo7 = "17. depois add 1 xicara de leite em pó \n "
+décimo8 = "18. mexa até ficar homogeneo \n "
+décimo9 = "19. reserve na geladeira \n "
+// preparo 3 (recheio 2, creme de brigadeiro) 
+vigesimo = "20. add 2 caixas de creme de leite na panela \n "
+vigésimo1Passo = "21. depois adicione 2 colheres de nescau \n "
+vigésimo2Passo = "22. misture em fogo médio até ficar homogeneo \n "
+vigésimo3Passo = "23. reserve na geladeira \n "
+// calda
+vigésim4Passo = "24. adicione duas xicara de leite na panela \n "
+vigésimo5Passo = "24. add 4 colheres de leite em pó \n "
+vigésimo6Passo = "25. misture até ficar homogeneo \n "
+// montagem 
+vigésimo7Passo = "27. retire o bolo assado da forma \n  "
+vigesimo8passo =" 28. corte em 3 camadas \n "
+vigesimo9passo = "29. corte as uvas no meio \n "
+trigesimopasso = " 30. molhe a primeira camada com leite \n "
+trigesimo1passo = "31. passe o primeiro recheio e coloque as uvas cortadas no meio do bolo \n "
+trigesimo2passo = "32.coloque a outra camada de bol,o por cima da primeira \n "
+trigesimo3passo = "33.molhe comm leite e adicione o recheio de brigadeiro \n "
+trigesimo4passo = "34. coloque a ultima camada de bolo e passe a calda de chocolate por cima \n "
+tregesimo5passo = "35. decore com uvas cortadas por cima \n "
+//utilizando o console.log para exibir as informaçoes
+console.log(primeiroPasso,segundoPasso,terceiroPasso,quartoPasso,quintoPasso,sextoPasso,sétimoPasso,oitavoPasso,nonoPassoPasso,décimoPassoPasso,décimoSegundoPasso,décimoterceiroPasso,décimoQuartoPasso,décimoQuintoPasso, décimosextoPasso,décimo7, décimo8,décimo9,)
